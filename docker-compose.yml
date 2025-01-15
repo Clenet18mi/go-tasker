@@ -1,0 +1,10 @@
+services:
+  go-tasker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: go-tasker
+    volumes:
+      - ./:/workspace
+    working_dir: /workspace
+    command: ["-cmd", "backup", "-source", "/workspace", "-dest", "/backup"]
