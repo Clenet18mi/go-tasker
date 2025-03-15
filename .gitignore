@@ -1,0 +1,7 @@
+go-tasker
+go-tasker.exe
+*.tar.gz
+*.zip
+*.gz
+*.log
+*.backup
